@@ -1,0 +1,39 @@
+11:51:05 **** Incremental Build of configuration Debug for project Audio_CICell_trans ****
+make all 
+D:/Vitis/Vitis/2022.1/gnuwin/bin/make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+D:/Vitis/Vitis/2022.1/gnuwin/bin/make --no-print-directory main-build
+'Building file: ../src/demo.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/demo.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -ID:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/CICell_trans/export/CICell_trans/sw/CICell_trans/standalone_domain/bspinclude/include -MMD -MP -MF"src/demo.d" -MT"src/demo.o" -o "src/demo.o" "../src/demo.c"
+../src/demo.c: In function 'main':
+../src/demo.c:355:55: warning: passing argument 2 of 'save_kws_audio_to_sd' from incompatible pointer type [-Wincompatible-pointer-types]
+  355 |             save_kws_audio_to_sd("0:/record_dma.raw", dma_bytes, 96000*2, 96000);
+      |                                                       ^~~~~~~~~
+      |                                                       |
+      |                                                       const uint8_t * {aka const unsigned char *}
+../src/demo.c:275:67: note: expected 'const int32_t *' {aka 'const long int *'} but argument is of type 'const uint8_t *' {aka 'const unsigned char *'}
+  275 | static void save_kws_audio_to_sd(const char *path, const int32_t *buf, size_t samples, uint32_t sample_rate)
+      |                                                    ~~~~~~~~~~~~~~~^~~
+'Finished building: ../src/demo.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -ID:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/CICell_trans/export/CICell_trans/sw/CICell_trans/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: Audio_CICell_trans.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LD:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/CICell_trans/export/CICell_trans/sw/CICell_trans/standalone_domain/bsplib/lib -o "Audio_CICell_trans.elf"  ./src/userio/userio.o  ./src/kws/kws_engine.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/demo.o ./src/platform.o   -lm -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxil,-lgcc,-lc,--end-group
+'Finished building target: Audio_CICell_trans.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size Audio_CICell_trans.elf  |tee "Audio_CICell_trans.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 107712	   3200	35508384	35619296	21f81e0	Audio_CICell_trans.elf
+'Finished building: Audio_CICell_trans.elf.size'
+' '
+
+11:51:07 Build Finished (took 1s.664ms)
+

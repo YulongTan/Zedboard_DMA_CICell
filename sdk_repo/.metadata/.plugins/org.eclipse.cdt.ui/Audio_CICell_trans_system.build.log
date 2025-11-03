@@ -1,0 +1,10 @@
+11:51:07 **** Incremental Build of configuration Debug for project Audio_CICell_trans_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 9612 D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/CICell_trans/export/CICell_trans/CICell_trans.xpfm standalone_domain D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans_system/Debug/system.bif
+sdcard_gen --xpfm D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/CICell_trans/export/CICell_trans/CICell_trans.xpfm --sys_config CICell_trans --bif D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans_system/Debug/system.bif --bitstream D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans/_ide/bitstream/design_1_wrapper.bit --elf D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans/Debug/Audio_CICell_trans.elf,ps7_cortexa9_0
+creating BOOT.BIN using D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans/_ide/bitstream/design_1_wrapper.bit
+Running D:/Vitis/Vitis/2022.1/bin/bootgen  -image D:/Vitis/USERS/10_Zedboard_audio_in/Zedboard-DMA-2018.2-1/sdk_appsrc_with_CICell/sdk_repo/Audio_CICell_trans_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+
+11:51:15 Build Finished (took 7s.779ms)
+
